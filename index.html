@@ -1,0 +1,1263 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosmetikstudio Nela – Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+<style>body{margin:0;background:#F5F3EC}</style>
+</head>
+<body>
+<!-- Desktop-Version (1440 px) -->
+<template id="dc-desktop">
+<style>
+body{margin:0;background:#F5F3EC}
+section[id]{scroll-margin-top:88px}
+a{color:#353832;text-decoration:none}a:hover{color:#515C4C}
+.site-footer a{transition:opacity .2s ease}
+.site-footer a:hover{opacity:.7}
+.nav a{transition:color .2s ease}
+.nav a:hover{color:#353832}
+.btn{transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.btn-primary:hover{background:#353832;color:#F5F3EC}
+.btn-secondary:hover{background:#DCE6D5;color:#353832}
+button:focus-visible,a:focus-visible{outline:1px solid #515C4C;outline-offset:4px}
+.seal{transition:background-color .35s ease}
+.seal:hover{background:#353832 !important;color:#F5F3EC !important}
+.seal-ring{transform-origin:150px 150px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.seal:hover .seal-ring{transform:rotate(60deg)}
+@media (prefers-reduced-motion: reduce){.seal-ring{transition:none}}
+.rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}
+@keyframes rise{from{transform:translateY(22px)}to{transform:none}}
+.draw{transform-origin:left;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .3s both}
+@keyframes slowzoom{from{transform:scale(1.05)}to{transform:none}}
+.slowzoom{transform-origin:70% 50%;animation:slowzoom 9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{from{transform:scaleX(.2)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){.rise,.draw,.slowzoom{animation:none;transform:none}}
+</style>
+<div id="home" style="width: 1440px; margin: 0 auto; box-sizing: border-box; background: #F5F3EC; color: #353832; font-family: 'Manrope', system-ui, sans-serif; overflow: clip">
+
+<header style="position: sticky; top: 0; z-index: 50; background: rgba(245, 243, 236, 0.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); height: 88px; box-sizing: border-box; padding: 0 64px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center">
+<a href="#home" aria-label="Kosmetikstudio Nela" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 19px; font-weight: 500; letter-spacing: 0.22em; color: #353832; justify-self: start">KOSMETIKSTUDIO NELA</a>
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<nav class="nav" aria-label="Hauptnavigation" style="display: flex; gap: 40px; font-size: 13px; letter-spacing: 0.02em">
+<a href="#home" aria-current="page" style="color: #353832">Home</a>
+<a href="#behandlungen" style="color: #515C4C">Behandlungen &amp; Preise</a>
+<a href="#ueber-uns" style="color: #515C4C">Über uns</a>
+<a href="kontakt.html" style="color: #515C4C">Kontakt</a>
+</nav>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<nav class="nav" aria-label="Glavna navigacija" style="display: flex; gap: 40px; font-size: 13px; letter-spacing: 0.02em">
+<a href="#home" aria-current="page" style="color: #353832">Početna</a>
+<a href="#behandlungen" style="color: #515C4C">Tretmani i cijene</a>
+<a href="#ueber-uns" style="color: #515C4C">O nama</a>
+<a href="kontakt.html" style="color: #515C4C">Kontakt</a>
+</nav>
+</sc-if>
+<div role="group" aria-label="Sprache / Jezik" style="justify-self: end; display: flex; align-items: center; gap: 6px; font-size: 12px; letter-spacing: 0.12em">
+<button type="button" onClick="{{ pickDe }}" aria-pressed="{{deOn}}" style="background: none; border: 0; padding: 12px 4px; cursor: pointer; font: inherit; letter-spacing: inherit; color: {{deColor}}; border-bottom: 1px solid {{deLine}}">DE</button>
+<span aria-hidden="true" style="color: #B8C7AD">/</span>
+<button type="button" onClick="{{ pickHr }}" aria-pressed="{{hrOn}}" style="background: none; border: 0; padding: 12px 4px; cursor: pointer; font: inherit; letter-spacing: inherit; color: {{hrColor}}; border-bottom: 1px solid {{hrLine}}">HR</button>
+</div>
+</header>
+
+<main>
+<section aria-labelledby="hero-title" style="box-sizing: border-box; padding: 0">
+<div style="position: relative; height: 812px; overflow: hidden; background: #F5F3EC">
+<img class="slowzoom" src="assets/images/salon-hero.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 60%; filter: saturate(0.8)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(245, 243, 236, 0.9) 0%, rgba(245, 243, 236, 0.78) 45%, rgba(245, 243, 236, 0.5) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, #F5F3EC 0%, rgba(245, 243, 236, 0.7) 18%, rgba(245, 243, 236, 0) 50%), linear-gradient(180deg, #F5F3EC 0%, rgba(245, 243, 236, 0) 14%)"></div>
+<div style="position: absolute; inset: 0; box-sizing: border-box; padding: 0 64px 88px; display: flex; flex-direction: column; justify-content: flex-end">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div>
+<h1 id="hero-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 92px; line-height: 1; letter-spacing: -0.02em; color: #353832">
+<span class="rise d1" style="display: block">Professionelle Pflege.</span>
+<span style="display: flex; align-items: center; gap: 40px; margin-top: 8px"><span class="draw" aria-hidden="true" style="flex: 1; height: 1px; background: #515C4C"></span><span class="rise d2" style="font-style: italic; color: #515C4C">Natürliches Wohlbefinden.</span></span>
+</h1>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end">
+<p class="rise d3" style="grid-column: 1 / span 4; margin: 0; font-size: 17px; line-height: 1.65; color: #515C4C">Im Kosmetikstudio Nela stehen professionelle Behandlungen, persönliche Aufmerksamkeit und Ihr Wohlbefinden im Mittelpunkt.</p>
+<div class="rise d4" style="grid-column: 7 / span 6; display: flex; justify-content: flex-end; gap: 16px">
+<a class="btn btn-primary" href="#behandlungen" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Behandlungen entdecken</a>
+<a class="btn btn-secondary" href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: transparent; color: #353832; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Kontakt aufnehmen</a>
+</div>
+</div>
+</div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div>
+<h1 id="hero-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 92px; line-height: 1; letter-spacing: -0.02em; color: #353832">
+<span class="rise d1" style="display: block">Profesionalna njega.</span>
+<span style="display: flex; align-items: center; gap: 40px; margin-top: 8px"><span class="draw" aria-hidden="true" style="flex: 1; height: 1px; background: #515C4C"></span><span class="rise d2" style="font-style: italic; color: #515C4C">Prirodno blagostanje.</span></span>
+</h1>
+<div style="margin-top: 56px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end">
+<p class="rise d3" style="grid-column: 1 / span 4; margin: 0; font-size: 17px; line-height: 1.65; color: #515C4C">U Kosmetikstudiju Nela u središtu su profesionalni tretmani, osobna pažnja i Vaše blagostanje.</p>
+<div class="rise d4" style="grid-column: 7 / span 6; display: flex; justify-content: flex-end; gap: 16px">
+<a class="btn btn-primary" href="#behandlungen" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Otkrijte tretmane</a>
+<a class="btn btn-secondary" href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: transparent; color: #353832; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Kontaktirajte nas</a>
+</div>
+</div>
+</div></sc-if>
+</div>
+</div>
+</section>
+
+<section id="studio" aria-label="Unsere beliebtesten Behandlungen" style="box-sizing: border-box; padding: 240px 64px 60px">
+<div style="position: relative; height: 1420px">
+<video src="assets/video/fusspflege.mp4" poster="assets/images/fusspflege-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Medizinische Fußpflege" style="position: absolute; left: 0; top: 380px; width: 540px; height: 760px; object-fit: cover; object-position: center 40%; background: #E8E1D6"></video>
+<img src="assets/images/laser-haarentfernung.jpg" alt="Laser Haarentfernung" style="position: absolute; left: 852px; top: 780px; width: 460px; height: 560px; object-fit: cover; object-position: 74% 50%; background: #DCE6D5">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="position: absolute; left: 0; top: 0; width: 1312px; text-align: left">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; color: #353832; font-size: 32px; line-height: 1.1; text-align: start">Unsere beliebtesten</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; color: #353832; font-size: 96px; line-height: 1.02; letter-spacing: -1.44px; font-style: italic; color: #515C4C; text-align: start">Behandlungen.</h2>
+<p style="margin: 24px 0 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #515C4C; text-align: start">Ausgewählte Behandlungen, die unsere Kunden besonders schätzen, mit Sorgfalt und Zeit für jedes Detail.</p>
+</div>
+<div style="position: absolute; left: 700px; top: 1230px; width: 300px; box-sizing: border-box; padding: 28px 32px 30px; background: #F5F3EC; z-index: 2">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.08; color: #353832">Laser Haarentfernung</h3>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #515C4C">Für dauerhaft glatte Haut.</p>
+</div>
+<div style="position: absolute; left: 0; top: 1190px; width: 520px">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.05; letter-spacing: -0.01em; color: #353832">Medizinische Fußpflege</h3>
+<p style="margin: 14px 0 0; max-width: 460px; font-size: 16px; line-height: 1.65; color: #515C4C">Fachgerechte Pflege für gesunde, gepflegte Füße – der Schwerpunkt unseres Studios.</p>
+</div>
+<div style="position: absolute; left: 732px; top: 380px; width: 520px">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<h3 style="margin: 16px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.015em; color: #353832"><span style="display: flex; align-items: center; gap: 12px">Gesichts<span aria-hidden="true" style="display: block; width: 32px; height: 2px; margin-top: 8px; background: #353832"></span></span><span style="display: block; font-style: italic; color: #515C4C">behandlungen</span></h3>
+<p style="margin: 20px 0 0; font-size: 16px; line-height: 1.65; color: #515C4C">Pflegende Behandlungen für ein frisches, gepflegtes Hautbild, abgestimmt auf Ihre Haut.</p>
+<a href="#behandlungen" style="margin-top: 24px; display: inline-flex; align-items: center; gap: 12px; padding: 8px 0; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832; border-bottom: 1px solid #353832">Mehr erfahren<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; top: 0; width: 1312px; text-align: left">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; color: #353832; font-size: 32px; line-height: 1.1">Naši najpopularniji</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; color: #353832; font-size: 132px; line-height: 0.95; letter-spacing: -0.03em; font-style: italic; color: #515C4C">tretmani.</h2>
+<p style="margin: 24px 0 0; max-width: 560px; font-size: 17px; line-height: 1.7; color: #515C4C">Odabrani tretmani koje naši klijenti posebno cijene, uz pažnju i vrijeme za svaki detalj.</p>
+</div>
+<div style="position: absolute; left: 700px; top: 1230px; width: 300px; box-sizing: border-box; padding: 28px 32px 30px; background: #F5F3EC; z-index: 2">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.08; color: #353832">Lasersko uklanjanje dlačica</h3>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #515C4C">Za trajno glatku kožu.</p>
+</div>
+<div style="position: absolute; left: 0; top: 1190px; width: 520px">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 52px; line-height: 1.05; letter-spacing: -0.01em; color: #353832">Medicinska pedikura</h3>
+<p style="margin: 14px 0 0; max-width: 460px; font-size: 16px; line-height: 1.65; color: #515C4C">Stručna njega za zdrava i njegovana stopala – specijalnost našeg studija.</p>
+</div>
+<div style="position: absolute; left: 732px; top: 380px; width: 520px">
+<span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<h3 style="margin: 16px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.015em; color: #353832"><span style="display: block">Tretmani</span><span style="display: block; font-style: italic; color: #515C4C">lica</span></h3>
+<p style="margin: 20px 0 0; font-size: 16px; line-height: 1.65; color: #515C4C">Njegujući tretmani za svjež i njegovan izgled kože, prilagođeni Vašoj koži.</p>
+<a href="#behandlungen" style="margin-top: 24px; display: inline-flex; align-items: center; gap: 12px; padding: 8px 0; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832; border-bottom: 1px solid #353832">Saznajte više<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+</div>
+</sc-if>
+</div>
+</section>
+
+<section id="behandlungen" aria-label="Behandlungen &amp; Preise" style="box-sizing: border-box; padding: 120px 64px 140px; background: #F5F3EC; color: #353832; font-family: Manrope, system-ui, sans-serif">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="text-align: center">
+<h2 style="margin: 0; letter-spacing: -0.72px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 72px; line-height: 1.06; ">Behandlungen&nbsp;<span style="font-style: italic; color: #515C4C">&amp; Preise</span></h2>
+<p style="margin: 24px auto 0; max-width: 540px; font-size: 17px; line-height: 1.65; color: #515C4C">Jede Behandlung erfolgt mit Sorgfalt und Zeit für Sie.</p>
+</div>
+<ul style="list-style: none; margin: 72px auto 0; padding: 0; max-width: 1100px; border-top: 1px solid rgba(53, 56, 50, 0.16)"><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on1}}" onClick="{{ pick1 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1.1; color: {{c1}}">Medizinische Fußpflege<span style="margin-left: 16px; font-family: Manrope, sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #8FA383; vertical-align: 8px">Schwerpunkt</span></span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot1}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Fachgerechte Pflege für gesunde, gepflegte Füße, der Schwerpunkt unseres Studios.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Medizinische Fußpflege</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Fußpflege mit Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Behandlung von Hühneraugen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Behandlung eingewachsener Nägel</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on2}}" onClick="{{ pick2 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c2}}">Nageldesign &amp; Maniküre</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot2}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Gepflegte Hände und Nägel, von der klassischen Maniküre bis zum individuellen Nageldesign.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Klassische Maniküre</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Maniküre mit Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Shellac / Gel-Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gel-Modellage – Neuset</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gel-Modellage – Auffüllen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on3}}" onClick="{{ pick3 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c3}}">Laser Haarentfernung</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot3}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Dauerhafte Haarentfernung mit Laser, Preise pro Sitzung und als Paket.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Oberlippe</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Bikinizone</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Unterschenkel</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="padding: 22px 0 4px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #515C4C">Pakete</li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 Sitzungen</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 Sitzungen</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on4}}" onClick="{{ pick4 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">04</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c4}}">Waxing &amp; Depilation</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot4}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Schnelle und gründliche Haarentfernung mit Wachs.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Oberlippe</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Bikinizone</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Beine halb</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on5}}" onClick="{{ pick5 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">05</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c5}}">Augenbrauen &amp; Powder Brows</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot5}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show5 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Augenbrauenpflege und Powder Brows für einen natürlich definierten Blick.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Augenbrauen formen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Augenbrauen färben</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Powder Brows</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Powder Brows – Nachbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on6}}" onClick="{{ pick6 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">06</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c6}}">Make-up</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot6}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show6 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Make-up für besondere Anlässe, abgestimmt auf Ihren Typ.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Tages-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Abend-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Braut-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on7}}" onClick="{{ pick7 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">07</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c7}}">Gesichtsbehandlungen</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot7}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show7 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Pflegende Behandlungen für ein frisches, gepflegtes Hautbild.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Klassische Gesichtsbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Tiefenreinigung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Feuchtigkeitsbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Anti-Aging-Behandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li></ul>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="text-align: center">
+<h2 style="margin: 0; letter-spacing: -0.72px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 72px; line-height: 1.06; ">Tretmani&nbsp;<span style="font-style: italic; color: #515C4C">i cijene</span></h2>
+<p style="margin: 24px auto 0; max-width: 540px; font-size: 17px; line-height: 1.65; color: #515C4C">Svaki tretman izvodimo pažljivo i s dovoljno vremena za Vas.</p>
+</div>
+<ul style="list-style: none; margin: 72px auto 0; padding: 0; max-width: 1100px; border-top: 1px solid rgba(53, 56, 50, 0.16)"><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on1}}" onClick="{{ pick1 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1.1; color: {{c1}}">Medicinska pedikura<span style="margin-left: 16px; font-family: Manrope, sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #8FA383; vertical-align: 8px">Specijalnost</span></span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot1}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Stručna njega za zdrava i njegovana stopala, specijalnost našeg studija.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Medicinska pedikura</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Pedikura s lakiranjem</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Tretman kurjeg oka</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Tretman uraslih noktiju</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on2}}" onClick="{{ pick2 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c2}}">Dizajn noktiju i manikura</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot2}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Njegovane ruke i nokti, od klasične manikure do individualnog dizajna noktiju.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Klasična manikura</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Manikura s lakiranjem</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Trajni lak (gel lak)</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gel nokti – nova izrada</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gel nokti – korekcija</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on3}}" onClick="{{ pick3 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c3}}">Lasersko uklanjanje dlačica</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot3}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Trajno uklanjanje dlačica laserom, cijene po tretmanu i u paketu.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gornja usna</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Bikini zona</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Potkoljenice</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="padding: 22px 0 4px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #515C4C">Paketi</li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 tretmana</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 tretmana</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on4}}" onClick="{{ pick4 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">04</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c4}}">Depilacija i waxing</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot4}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Brzo i temeljito uklanjanje dlačica voskom.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Gornja usna</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Bikini zona</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Pola nogu</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on5}}" onClick="{{ pick5 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">05</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c5}}">Obrve i Powder Brows</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot5}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show5 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Njega obrva i Powder Brows za prirodno definiran pogled.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Oblikovanje obrva</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Bojanje obrva</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Powder Brows</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Powder Brows – korekcija</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on6}}" onClick="{{ pick6 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">06</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c6}}">Šminkanje</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot6}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show6 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Šminkanje za posebne prilike, prilagođeno Vama.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Dnevno šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Večernje šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Svadbeno šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on7}}" onClick="{{ pick7 }}" style="width: 100%; display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">07</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 36px; line-height: 1.1; color: {{c7}}">Tretmani lica</span>
+<span aria-hidden="true" style="justify-self: end; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot7}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show7 }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: 80px 1fr 1.6fr; column-gap: 0; padding: 0 0 40px">
+<span></span>
+<p style="margin: 14px 0 0; padding-right: 48px; font-size: 16px; line-height: 1.65; color: #515C4C">Njegujući tretmani za svjež i njegovan izgled kože.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Klasični tretman lica</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Dubinsko čišćenje lica</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Hidratantni tretman</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 12px; padding: 14px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 15px; color: #353832">Anti-age tretman</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 64px; text-align: right; font-size: 15px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li></ul>
+</sc-if>
+</section>
+<section id="bewertungen" aria-labelledby="reviews-title" style="height: 820px; box-sizing: border-box; padding: 140px 175px; background: #E8E1D6">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<h2 id="reviews-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.1; color: #353832">Was unsere Kunden sagen</h2>
+<div style="display: flex; align-items: center; gap: 20px">
+<span aria-live="polite" style="font-size: 13px; letter-spacing: 0.16em; color: #515C4C; min-width: 64px; text-align: center">{{rvLabel}}</span>
+<button type="button" onClick="{{ rvPrev }}" aria-label="Vorherige Bewertung" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M22 6H2M7 1L2 6l5 5"></path></svg></button>
+<button type="button" onClick="{{ rvNext }}" aria-label="Nächste Bewertung" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M0 6h20M15 1l5 5-5 5"></path></svg></button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; margin-top: 88px">
+<div style="grid-column: 1 / span 11; min-height: 300px">
+<sc-if value="{{ r1 }}" hint-placeholder-val="{{ true }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Freundlich, sehr kompetent, professionell, unkompliziert. Auch englischsprechend. Sehr zu empfehlen.“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: rgb(81, 92, 76)"></span><cite style="font-style: normal; color: rgb(53, 56, 50)">Zoran K.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r2 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Sie ist einfach die Nummer 1. Seit Jahren habe ich Probleme mit meinen Fußnägeln und nur sie konnte mir da helfen. Wir kommen extra aus Oberhausen hierher und es lohnt sich. Danke, Nela!“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Rojda M.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r3 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Nela ist eine sehr freundliche und professionelle Frau. Ich empfehle ihre Leistungen von Herzen weiter.“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Jelena S.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+</div>
+</div>
+<div style="margin-top: 56px; display: flex; align-items: center; justify-content: space-between; gap: 48px">
+<div aria-hidden="true" style="flex: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px">
+<span style="display: block; height: 2px; background: {{seg1}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg2}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg3}}; transition: background-color 0.4s ease"></span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #515C4C; white-space: nowrap">5 / 5 auf Google · <a href="#" style="color: #353832; border-bottom: 1px solid #353832">Alle Bewertungen</a></p>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<h2 id="reviews-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1.1; color: #353832">Što kažu naši klijenti</h2>
+<div style="display: flex; align-items: center; gap: 20px">
+<span aria-live="polite" style="font-size: 13px; letter-spacing: 0.16em; color: #515C4C; min-width: 64px; text-align: center">{{rvLabel}}</span>
+<button type="button" onClick="{{ rvPrev }}" aria-label="Prethodna recenzija" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M22 6H2M7 1L2 6l5 5"></path></svg></button>
+<button type="button" onClick="{{ rvNext }}" aria-label="Sljedeća recenzija" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M0 6h20M15 1l5 5-5 5"></path></svg></button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; margin-top: 88px">
+<div style="grid-column: 1 / span 11; min-height: 300px">
+<sc-if value="{{ r1 }}" hint-placeholder-val="{{ true }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Ljubazna, vrlo kompetentna, profesionalna i nekomplicirana. Govori i engleski. Toplo preporučujem.“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: rgb(81, 92, 76)"></span><cite style="font-style: normal; color: rgb(53, 56, 50)">Zoran</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r2 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Ona je jednostavno broj 1. Godinama imam problema s noktima na nogama i samo mi je ona mogla pomoći. Dolazimo posebno iz Oberhausena i isplati se. Hvala, Nela!“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Rojda M.</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r3 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.26; letter-spacing: -0.005em; color: #353832">„Nela je vrlo ljubazna i profesionalna žena. Toplo preporučujem njezine usluge.“</p>
+<footer style="margin-top: 36px; display: flex; align-items: center; gap: 16px; font-size: 14px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Jelena S.</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+</div>
+</div>
+<div style="margin-top: 56px; display: flex; align-items: center; justify-content: space-between; gap: 48px">
+<div aria-hidden="true" style="flex: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px">
+<span style="display: block; height: 2px; background: {{seg1}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg2}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg3}}; transition: background-color 0.4s ease"></span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #515C4C; white-space: nowrap">5 / 5 na Googleu · <a href="#" style="color: #353832; border-bottom: 1px solid #353832">Sve recenzije</a></p>
+</div>
+</sc-if>
+</section>
+
+<section id="ueber-uns" aria-labelledby="about-title" style="height: 1020px; box-sizing: border-box; padding: 160px 64px 0; background: #F5F3EC">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: stretch">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="grid-column: 1 / span 6; height: 700px; display: flex; flex-direction: column; justify-content: space-between"><div>
+<h2 id="about-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.06; letter-spacing: -0.01em; color: #353832"><span style="display: block">Das bin ich,</span><span style="display: block; font-style: italic; color: #515C4C">Daniela Lončar</span></h2>
+<p style="margin: 28px 0 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #515C4C">Als Fachfrau für medizinische Fußpflege arbeite ich mit einem genauen Blick für Details , und nehme mir Zeit für Ihre Wünsche.</p>
+<a class="btn btn-secondary" href="#ueber-uns" style="display: inline-flex; align-items: center; gap: 12px; margin-top: 40px; height: 52px; box-sizing: border-box; padding: 0 28px; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832">Mehr über mich<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+</div>
+<div style="width: 560px; box-sizing: border-box; padding: 44px 48px 52px; background: linear-gradient(180deg, #B8C7AD 0%, #DCE6D5 55%, rgba(220, 230, 213, 0) 100%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; column-gap: 24px">
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{yVal}}<span style="font-size: 36px; color: #515C4C">+</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">Jahre Erfahrung</span></div>
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{tVal}}<span style="font-size: 36px; color: #515C4C">+</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">Behandlungen</span></div>
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{gVal}}<span style="font-size: 36px; color: #515C4C">/5</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">Google-Bewertungen</span></div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="grid-column: 1 / span 6; height: 700px; display: flex; flex-direction: column; justify-content: space-between"><div>
+<h2 id="about-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.06; letter-spacing: -0.01em; color: #353832"><span style="display: block">To sam ja,</span><span style="display: block; font-style: italic; color: #515C4C">Daniela Lončar</span></h2>
+<p style="margin: 28px 0 0; max-width: 460px; font-size: 17px; line-height: 1.7; color: #515C4C">Kao stručnjakinja za medicinsku pedikuru radim s okom za detalje i uzimam si vremena za Vaše želje.</p>
+<a class="btn btn-secondary" href="#ueber-uns" style="display: inline-flex; align-items: center; gap: 12px; margin-top: 40px; height: 52px; box-sizing: border-box; padding: 0 28px; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832">Više o meni<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+</div>
+<div style="width: 560px; box-sizing: border-box; padding: 44px 48px 52px; background: linear-gradient(180deg, #B8C7AD 0%, #DCE6D5 55%, rgba(220, 230, 213, 0) 100%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; column-gap: 24px">
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{yVal}}<span style="font-size: 36px; color: #515C4C">+</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">godina iskustva</span></div>
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{tVal}}<span style="font-size: 36px; color: #515C4C">+</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">tretmana</span></div>
+<div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 60px; line-height: 1; color: #353832">{{gVal}}<span style="font-size: 36px; color: #515C4C">/5</span></span><span style="display: block; margin-top: 12px; font-size: 14px; color: #515C4C">Google recenzije</span></div>
+</div>
+</div>
+</sc-if>
+<div style="grid-column: 7 / span 6; grid-row: 1; position: relative; height: 700px">
+<img src="assets/images/daniela-loncar.jpg" alt="Daniela Lončar im Kosmetikstudio Nela" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%">
+</div>
+</div>
+</section>
+
+<section id="termin" aria-labelledby="cta-title" style="height: 560px; box-sizing: border-box; padding: 40px 64px 120px; background: #F5F3EC">
+<div style="height: 100%; box-sizing: border-box; padding: 0 64px; background: #DCE6D5; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<h2 id="cta-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.06; letter-spacing: -0.01em; color: #353832">Bereit für <span style="font-style: italic; color: #515C4C">Ihren Termin?</span></h2>
+<p style="margin: 20px auto 0; max-width: 480px; font-size: 17px; line-height: 1.65; color: #515C4C">Rufen Sie an . Gemeinsam finden wir den <br>passenden Termin für Sie.</p>
+<div style="margin-top: 40px; display: flex; align-items: center; justify-content: center; gap: 32px">
+<a class="btn btn-primary" href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Termin vereinbaren</a>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<h2 id="cta-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1.06; letter-spacing: -0.01em; color: #353832">Spremni za <span style="font-style: italic; color: #515C4C">Vaš termin?</span></h2>
+<p style="margin: 20px auto 0; max-width: 480px; font-size: 17px; line-height: 1.65; color: #515C4C">Nazovite nas. Zajedno ćemo pronaći termin <br>koji Vam odgovara.</p>
+<div style="margin-top: 40px; display: flex; align-items: center; justify-content: center; gap: 32px">
+<a class="btn btn-primary" href="kontakt.html" style="display: inline-flex; align-items: center; justify-content: center; height: 54px; min-width: 240px; box-sizing: border-box; padding: 0 34px; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Zakažite termin</a>
+</div>
+</sc-if>
+</div>
+</section>
+
+
+</main>
+
+<footer class="site-footer" style="box-sizing: border-box; padding: 96px 64px 0; background: linear-gradient(180deg, #515C4C 0%, #6E7C65 38%, #B8C7AD 72%, #E7ECE0 92%, #F5F3EC 100%); color: #F5F3EC">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start">
+<div style="grid-column: 1 / span 6">
+<a href="#home" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; color: #F5F3EC">Kosmetikstudio Nela</a>
+<p style="margin: 16px 0 0; font-size: 14px; color: #DCE6D5">Professionelle Pflege. Natürliches Wohlbefinden.</p>
+<div style="margin-top: 24px; display: flex; gap: 20px; align-items: center">
+<a href="https://www.instagram.com/kosmetikstudio.nela/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; margin-left: -13px; align-items: center; justify-content: center; color: #F5F3EC"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+<a href="tel:+491776551514" style="font-size: 14px; color: #F5F3EC">+49 177 6551514</a>
+</div>
+</div>
+<nav aria-label="Fußzeilennavigation" style="grid-column: 9 / span 2">
+<h3 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; color: #F5F3EC">Navigation</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#home" style="color: #F5F3EC">Home</a></li><li><a href="#behandlungen" style="color: #F5F3EC">Behandlungen &amp; Preise</a></li><li><a href="#ueber-uns" style="color: #F5F3EC">Über uns</a></li><li><a href="kontakt.html" style="color: #F5F3EC">Kontakt</a></li></ul>
+</nav>
+<div style="grid-column: 11 / span 2">
+<h3 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; color: #F5F3EC">Rechtliches</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#impressum" style="color: #F5F3EC">Impressum</a></li><li><a href="#datenschutz" style="color: #F5F3EC">Datenschutz</a></li></ul>
+</div>
+</div>
+<p aria-hidden="true" style="margin: 72px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 158px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: rgba(245, 243, 236, 0.5); text-align: center">Kosmetikstudio Nela</p>
+<div style="margin-top: 48px; padding: 24px 0 28px; border-top: 1px solid rgba(53, 56, 50, 0.16); display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.04em; color: #515C4C">
+<span>© 2026 Kosmetikstudio Nela. Alle Rechte vorbehalten.</span>
+<span>Gronauerstraße 24 · 60385 Frankfurt am Main</span>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start">
+<div style="grid-column: 1 / span 6">
+<a href="#home" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; color: #F5F3EC">Kosmetikstudio Nela</a>
+<p style="margin: 16px 0 0; font-size: 14px; color: #DCE6D5">Profesionalna njega. Prirodno blagostanje.</p>
+<div style="margin-top: 24px; display: flex; gap: 20px; align-items: center">
+<a href="https://www.instagram.com/kosmetikstudio.nela/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; margin-left: -13px; align-items: center; justify-content: center; color: #F5F3EC"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+<a href="tel:+491776551514" style="font-size: 14px; color: #F5F3EC">+49 177 6551514</a>
+</div>
+</div>
+<nav aria-label="Navigacija u podnožju" style="grid-column: 9 / span 2">
+<h3 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; color: #F5F3EC">Navigation</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#home" style="color: #F5F3EC">Početna</a></li><li><a href="#behandlungen" style="color: #F5F3EC">Tretmani i cijene</a></li><li><a href="#ueber-uns" style="color: #F5F3EC">O nama</a></li><li><a href="kontakt.html" style="color: #F5F3EC">Kontakt</a></li></ul>
+</nav>
+<div style="grid-column: 11 / span 2">
+<h3 style="margin: 0 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; color: #F5F3EC">Pravno</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#impressum" style="color: #F5F3EC">Impressum</a></li><li><a href="#datenschutz" style="color: #F5F3EC">Zaštita podataka</a></li></ul>
+</div>
+</div>
+<p aria-hidden="true" style="margin: 72px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 158px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: rgba(245, 243, 236, 0.5); text-align: center">Kosmetikstudio Nela</p>
+<div style="margin-top: 48px; padding: 24px 0 28px; border-top: 1px solid rgba(53, 56, 50, 0.16); display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.04em; color: #515C4C">
+<span>© 2026 Kosmetikstudio Nela. Sva prava pridržana.</span>
+<span>Gronauerstraße 24 · 60385 Frankfurt am Main</span>
+</div>
+</sc-if>
+</footer>
+
+</div>
+</template>
+<!-- Mobile Version -->
+<template id="dc-mobile">
+<style>
+body{margin:0;background:#F5F3EC}
+section[id]{scroll-margin-top:64px}
+a{color:#353832;text-decoration:none}a:hover{color:#515C4C}
+.site-footer a{transition:opacity .2s ease}
+.site-footer a:hover{opacity:.7}
+.nav a{transition:color .2s ease}
+.nav a:hover{color:#353832}
+.btn{transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.btn-primary:hover{background:#353832;color:#F5F3EC}
+.btn-secondary:hover{background:#DCE6D5;color:#353832}
+button:focus-visible,a:focus-visible{outline:1px solid #515C4C;outline-offset:4px}
+.seal{transition:background-color .35s ease}
+.seal:hover{background:#353832 !important;color:#F5F3EC !important}
+.seal-ring{transform-origin:130px 130px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.seal:hover .seal-ring{transform:rotate(60deg)}
+@media (prefers-reduced-motion: reduce){.seal-ring{transition:none}}
+.rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}
+@keyframes rise{from{transform:translateY(22px)}to{transform:none}}
+.draw{transform-origin:left;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .3s both}
+@keyframes slowzoom{from{transform:scale(1.05)}to{transform:none}}
+.slowzoom{transform-origin:70% 50%;animation:slowzoom 9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes draw{from{transform:scaleX(.2)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){.rise,.draw,.slowzoom{animation:none;transform:none}}
+
+.mnav a{display:block;padding:14px 0;border-bottom:1px solid rgba(53,56,50,.1);font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;color:#353832}
+</style>
+<div id="home" style="width: 100%; margin: 0 auto; box-sizing: border-box; background: #F5F3EC; color: #353832; font-family: 'Manrope', system-ui, sans-serif; overflow: clip">
+<header style="position: sticky; top: 0; z-index: 50; height: 64px; box-sizing: border-box; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; background: rgba(245, 243, 236, 0.96); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px)">
+<a href="#home" aria-label="Kosmetikstudio Nela" style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 15px; font-weight: 500; letter-spacing: 0.22em; color: #353832">KOSMETIKSTUDIO NELA</a>
+<button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{menuOn}}" aria-label="Menü" style="width: 44px; height: 44px; margin-right: -10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; background: none; border: 0; cursor: pointer; padding: 0">
+<span aria-hidden="true" style="display: block; width: 22px; height: 1px; background: #353832; transform: translateY({{bar1}}px) rotate({{rot1m}}deg); transition: transform 0.3s ease"></span>
+<span aria-hidden="true" style="display: block; width: 22px; height: 1px; background: #353832; transform: translateY({{bar2}}px) rotate({{rot2m}}deg); transition: transform 0.3s ease"></span>
+</button>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; right: 0; top: 64px; box-sizing: border-box; padding: 12px 20px 28px; background: #F5F3EC; border-bottom: 1px solid rgba(53, 56, 50, 0.12); box-shadow: 0 18px 30px rgba(53, 56, 50, 0.08)">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><nav class="mnav" aria-label="Hauptnavigation"><a href="#home" onClick="{{ closeMenu }}" aria-current="page">Home</a><a href="#behandlungen" onClick="{{ closeMenu }}">Behandlungen &amp; Preise</a><a href="#ueber-uns" onClick="{{ closeMenu }}">Über uns</a><a href="kontakt.html" onClick="{{ closeMenu }}">Kontakt</a></nav></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><nav class="mnav" aria-label="Glavna navigacija"><a href="#home" onClick="{{ closeMenu }}" aria-current="page">Početna</a><a href="#behandlungen" onClick="{{ closeMenu }}">Tretmani i cijene</a><a href="#ueber-uns" onClick="{{ closeMenu }}">O nama</a><a href="kontakt.html" onClick="{{ closeMenu }}">Kontakt</a></nav></sc-if>
+
+<div role="group" aria-label="Sprache / Jezik" style="margin-top: 20px; display: flex; align-items: center; gap: 6px; font-size: 13px; letter-spacing: 0.12em">
+<button type="button" onClick="{{ pickDe }}" aria-pressed="{{deOn}}" style="background: none; border: 0; padding: 12px 6px; cursor: pointer; font: inherit; letter-spacing: inherit; color: {{deColor}}; border-bottom: 1px solid {{deLine}}">DE</button>
+<span aria-hidden="true" style="color: #B8C7AD">/</span>
+<button type="button" onClick="{{ pickHr }}" aria-pressed="{{hrOn}}" style="background: none; border: 0; padding: 12px 6px; cursor: pointer; font: inherit; letter-spacing: inherit; color: {{hrColor}}; border-bottom: 1px solid {{hrLine}}">HR</button>
+</div>
+</div>
+</sc-if>
+</header>
+<main>
+<section aria-labelledby="hero-title" style="position: relative; min-height: 700px; box-sizing: border-box; padding: 300px 20px 48px; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden">
+<img class="slowzoom" src="assets/images/salon-hero.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 470px; object-fit: cover; object-position: 74% 60%; filter: saturate(0.8)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, #F5F3EC 0%, rgba(245, 243, 236, 0.35) 12%, rgba(245, 243, 236, 0.25) 35%, rgba(245, 243, 236, 0.85) 56%, #F5F3EC 68%)"></div>
+<div style="position: relative">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div>
+<h1 id="hero-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 42px; line-height: 1.04; letter-spacing: -0.02em; color: #353832">
+<span class="rise d1" style="display: block">Professionelle Pflege.</span>
+<span class="rise d2" style="display: block; margin-top: 4px; font-style: italic; color: #515C4C">Natürliches Wohlbefinden.</span>
+</h1>
+<span class="draw" aria-hidden="true" style="display: block; width: 72px; height: 1px; margin-top: 24px; background: #515C4C"></span>
+<p class="rise d3" style="margin: 24px 0 0; font-size: 16px; line-height: 1.65; color: #515C4C">Im Kosmetikstudio Nela stehen professionelle Behandlungen, persönliche Aufmerksamkeit und Ihr Wohlbefinden im Mittelpunkt.</p>
+<div class="rise d4" style="margin-top: 32px; display: flex; flex-direction: column; gap: 12px">
+<a class="btn btn-primary" href="#behandlungen" style="display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Behandlungen entdecken</a>
+<a class="btn btn-secondary" href="kontakt.html" style="display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: rgba(245, 243, 236, 0.6); color: #353832; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Kontakt aufnehmen</a>
+</div>
+</div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 42px; line-height: 1.04; letter-spacing: -0.02em; color: #353832">
+<span class="rise d1" style="display: block">Profesionalna njega.</span>
+<span class="rise d2" style="display: block; margin-top: 4px; font-style: italic; color: #515C4C">Prirodno blagostanje.</span>
+</h1>
+<span class="draw" aria-hidden="true" style="display: block; width: 72px; height: 1px; margin-top: 24px; background: #515C4C"></span>
+<p class="rise d3" style="margin: 24px 0 0; font-size: 16px; line-height: 1.65; color: #515C4C">U Kosmetikstudiju Nela u središtu su profesionalni tretmani, osobna pažnja i Vaše blagostanje.</p>
+<div class="rise d4" style="margin-top: 32px; display: flex; flex-direction: column; gap: 12px">
+<a class="btn btn-primary" href="#behandlungen" style="display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Otkrijte tretmane</a>
+<a class="btn btn-secondary" href="kontakt.html" style="display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: rgba(245, 243, 236, 0.6); color: #353832; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Kontaktirajte nas</a>
+</div>
+</div></sc-if>
+</div>
+</section>
+<section id="studio" aria-label="Unsere beliebtesten Behandlungen" style="box-sizing: border-box; padding: 96px 20px 120px">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div style="text-align: left">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1; color: #353832">Unsere beliebtesten</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.02em; font-style: italic; color: #515C4C">Behandlungen.</h2>
+<p style="margin: 20px 0 0; max-width: 330px; font-size: 15px; line-height: 1.65; color: #515C4C">Ausgewählte Behandlungen, die unsere Kunden besonders schätzen, mit Sorgfalt und Zeit für jedes Detail.</p>
+</div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div style="text-align: left">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 24px; line-height: 1.1; color: #353832">Naši najpopularniji</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 60px; line-height: 1; letter-spacing: -0.02em; font-style: italic; color: #515C4C">tretmani.</h2>
+<p style="margin: 20px 0 0; max-width: 330px; font-size: 15px; line-height: 1.65; color: #515C4C">Odabrani tretmani koje naši klijenti posebno cijene, uz pažnju i vrijeme za svaki detalj.</p>
+</div></sc-if>
+
+<video src="assets/video/fusspflege.mp4" poster="assets/images/fusspflege-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Medizinische Fußpflege" style="display: block; margin-top: 56px; width: 100%; height: 440px; object-fit: cover; object-position: center 40%; background: #E8E1D6"></video>
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div style="margin-top: 24px"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<h3 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.08; color: #353832">Medizinische Fußpflege</h3>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.65; color: #515C4C">Fachgerechte Pflege für gesunde, gepflegte Füße – der Schwerpunkt unseres Studios.</p></div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div style="margin-top: 24px"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<h3 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 1.08; color: #353832">Medicinska pedikura</h3>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.65; color: #515C4C">Stručna njega za zdrava i njegovana stopala – specijalnost našeg studija.</p></div></sc-if>
+
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div style="margin-top: 72px"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1; letter-spacing: -0.015em; color: #353832"><span style="display: flex; align-items: center; gap: 10px">Gesichts<span aria-hidden="true" style="display: block; width: 28px; height: 2px; margin-top: 6px; background: #353832"></span></span><span style="display: block; font-style: italic; color: #515C4C">behandlungen</span></h3>
+<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.65; color: #515C4C">Pflegende Behandlungen für ein frisches, gepflegtes Hautbild, abgestimmt auf Ihre Haut.</p>
+<a href="#behandlungen" style="margin-top: 20px; display: inline-flex; align-items: center; gap: 12px; padding: 8px 0; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832; border-bottom: 1px solid #353832">Mehr erfahren<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a></div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div style="margin-top: 72px"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<h3 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1; letter-spacing: -0.015em; color: #353832"><span style="display: block">Tretmani</span><span style="display: block; font-style: italic; color: #515C4C">lica</span></h3>
+<p style="margin: 16px 0 0; font-size: 15px; line-height: 1.65; color: #515C4C">Njegujući tretmani za svjež i njegovan izgled kože, prilagođeni Vašoj koži.</p>
+<a href="#behandlungen" style="margin-top: 20px; display: inline-flex; align-items: center; gap: 12px; padding: 8px 0; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832; border-bottom: 1px solid #353832">Saznajte više<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a></div></sc-if>
+
+<div style="position: relative; margin: 64px 0 0 auto; width: 300px">
+<img src="assets/images/laser-haarentfernung.jpg" alt="Laser Haarentfernung" style="display: block; width: 300px; height: 380px; object-fit: cover; object-position: 74% 50%; background: #DCE6D5">
+</div>
+<div style="position: relative; height: 0"><sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div style="position: absolute; left: 0; bottom: -64px; width: 236px; box-sizing: border-box; padding: 20px 22px 22px 0; background: #F5F3EC"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<h3 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.08; color: #353832">Laser Haarentfernung</h3>
+<p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: #515C4C">Für dauerhaft glatte Haut.</p></div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><div style="position: absolute; left: 0; bottom: -64px; width: 236px; box-sizing: border-box; padding: 20px 22px 22px 0; background: #F5F3EC"><span style="display: block; font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<h3 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 28px; line-height: 1.08; color: #353832">Lasersko uklanjanje dlačica</h3>
+<p style="margin: 8px 0 0; font-size: 14px; line-height: 1.6; color: #515C4C">Za trajno glatku kožu.</p></div></sc-if>
+</div>
+</section>
+<section id="behandlungen" aria-label="Behandlungen &amp; Preise" style="box-sizing: border-box; padding: 24px 20px 96px; background: #F5F3EC; color: #353832; font-family: Manrope, system-ui, sans-serif">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div style="text-align: center">
+<h2 style="margin: 0; letter-spacing: -0.72px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.06; ">Behandlungen&nbsp;<span style="font-style: italic; color: #515C4C">&amp; Preise</span></h2>
+<p style="margin: 16px auto 0; max-width: 300px; font-size: 15px; line-height: 1.65; color: #515C4C">Jede Behandlung erfolgt mit Sorgfalt und Zeit für Sie.</p>
+</div>
+<ul style="list-style: none; margin: 40px auto 0; padding: 0; max-width: 1100px; border-top: 1px solid rgba(53, 56, 50, 0.16)"><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on1}}" onClick="{{ pick1 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c1}}">Medizinische Fußpflege<span style="display: block; margin-top: 6px; font-family: Manrope, sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #8FA383">Schwerpunkt</span></span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot1}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Fachgerechte Pflege für gesunde, gepflegte Füße, der Schwerpunkt unseres Studios.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Medizinische Fußpflege</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Fußpflege mit Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Behandlung von Hühneraugen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Behandlung eingewachsener Nägel</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on2}}" onClick="{{ pick2 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c2}}">Nageldesign &amp; Maniküre</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot2}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Gepflegte Hände und Nägel, von der klassischen Maniküre bis zum individuellen Nageldesign.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Klassische Maniküre</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Maniküre mit Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Shellac / Gel-Lack</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gel-Modellage – Neuset</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gel-Modellage – Auffüllen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on3}}" onClick="{{ pick3 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c3}}">Laser Haarentfernung</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot3}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Dauerhafte Haarentfernung mit Laser, Preise pro Sitzung und als Paket.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Oberlippe</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Bikinizone</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Unterschenkel</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="padding: 22px 0 4px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #515C4C">Pakete</li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 Sitzungen</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 Sitzungen</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on4}}" onClick="{{ pick4 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">04</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c4}}">Waxing &amp; Depilation</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot4}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Schnelle und gründliche Haarentfernung mit Wachs.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Oberlippe</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Achseln</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Bikinizone</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Beine halb</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Beine komplett</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on5}}" onClick="{{ pick5 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">05</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c5}}">Augenbrauen &amp; Powder Brows</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot5}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show5 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Augenbrauenpflege und Powder Brows für einen natürlich definierten Blick.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Augenbrauen formen</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Augenbrauen färben</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Powder Brows</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Powder Brows – Nachbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on6}}" onClick="{{ pick6 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">06</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c6}}">Make-up</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot6}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show6 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Make-up für besondere Anlässe, abgestimmt auf Ihren Typ.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Tages-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Abend-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Braut-Make-up</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on7}}" onClick="{{ pick7 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">07</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c7}}">Gesichtsbehandlungen</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot7}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show7 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Pflegende Behandlungen für ein frisches, gepflegtes Hautbild.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Klassische Gesichtsbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Tiefenreinigung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Feuchtigkeitsbehandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Anti-Aging-Behandlung</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] Min.</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li></ul>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div style="text-align: center">
+<h2 style="margin: 0; letter-spacing: -0.72px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.06; ">Tretmani&nbsp;<span style="font-style: italic; color: #515C4C">i cijene</span></h2>
+<p style="margin: 16px auto 0; max-width: 300px; font-size: 15px; line-height: 1.65; color: #515C4C">Svaki tretman izvodimo pažljivo i s dovoljno vremena za Vas.</p>
+</div>
+<ul style="list-style: none; margin: 40px auto 0; padding: 0; max-width: 1100px; border-top: 1px solid rgba(53, 56, 50, 0.16)"><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on1}}" onClick="{{ pick1 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">01</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c1}}">Medicinska pedikura<span style="display: block; margin-top: 6px; font-family: Manrope, sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #8FA383">Specijalnost</span></span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot1}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Stručna njega za zdrava i njegovana stopala, specijalnost našeg studija.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Medicinska pedikura</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Pedikura s lakiranjem</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Tretman kurjeg oka</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Tretman uraslih noktiju</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on2}}" onClick="{{ pick2 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">02</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c2}}">Dizajn noktiju i manikura</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot2}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Njegovane ruke i nokti, od klasične manikure do individualnog dizajna noktiju.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Klasična manikura</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Manikura s lakiranjem</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Trajni lak (gel lak)</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gel nokti – nova izrada</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gel nokti – korekcija</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on3}}" onClick="{{ pick3 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">03</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c3}}">Lasersko uklanjanje dlačica</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot3}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Trajno uklanjanje dlačica laserom, cijene po tretmanu i u paketu.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gornja usna</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Bikini zona</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Potkoljenice</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="padding: 22px 0 4px; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #515C4C">Paketi</li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 tretmana</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">6 tretmana</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on4}}" onClick="{{ pick4 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">04</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c4}}">Depilacija i waxing</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot4}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Brzo i temeljito uklanjanje dlačica voskom.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Gornja usna</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Pazusi</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Bikini zona</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Pola nogu</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Cijele noge</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on5}}" onClick="{{ pick5 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">05</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c5}}">Obrve i Powder Brows</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot5}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show5 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Njega obrva i Powder Brows za prirodno definiran pogled.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Oblikovanje obrva</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Bojanje obrva</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Powder Brows</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Powder Brows – korekcija</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on6}}" onClick="{{ pick6 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">06</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c6}}">Šminkanje</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot6}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show6 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Šminkanje za posebne prilike, prilagođeno Vama.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Dnevno šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Večernje šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Svadbeno šminkanje</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li><li style="border-bottom: 1px solid rgba(53, 56, 50, 0.16)">
+<button type="button" aria-expanded="{{on7}}" onClick="{{ pick7 }}" style="width: 100%; display: grid; grid-template-columns: 34px 1fr 32px; align-items: center; padding: 20px 0; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: #353832">
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #8FA383">07</span>
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 25px; line-height: 1.15; color: {{c7}}">Tretmani lica</span>
+<span aria-hidden="true" style="justify-self: end; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; transform: rotate({{rot7}}deg); transition: transform 0.35s ease"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#353832" stroke-width="1.2"><path d="M9 1v16M1 9h16"></path></svg></span>
+</button>
+<sc-if value="{{ show7 }}" hint-placeholder-val="{{ false }}">
+<div style="display: block; padding: 0 0 28px 34px">
+<span></span>
+<p style="margin: 0 0 12px; padding-right: 0; font-size: 16px; line-height: 1.65; color: #515C4C">Njegujući tretmani za svjež i njegovan izgled kože.</p>
+<ul style="list-style: none; margin: 0; padding: 0"><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Klasični tretman lica</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Dubinsko čišćenje lica</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Hidratantni tretman</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li><li style="display: flex; align-items: baseline; gap: 10px; padding: 12px 0; border-bottom: 1px solid rgba(53, 56, 50, 0.12)"><span style="font-size: 14px; line-height: 1.4; color: #353832">Anti-age tretman</span><span aria-hidden="true" style="flex: 1; border-bottom: 1px dotted rgba(53, 56, 50, 0.35); transform: translateY(-4px)"></span><span style="font-size: 13px; color: #515C4C; white-space: nowrap">[XX] min</span><span style="min-width: 52px; text-align: right; font-size: 14px; font-weight: 500; white-space: nowrap">[XX] €</span></li></ul>
+</div>
+</sc-if>
+</li></ul>
+</sc-if>
+</section>
+<section id="bewertungen" aria-labelledby="reviews-title" style="box-sizing: border-box; padding: 80px 20px 80px; background: #E8E1D6">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}">
+<div>
+<h2 id="reviews-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1; color: #353832">Was unsere Kunden sagen</h2>
+</div>
+<div style="margin-top: 16px">
+<div style="min-height: 300px; display: flex; flex-direction: column; justify-content: center">
+<sc-if value="{{ r1 }}" hint-placeholder-val="{{ true }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Freundlich, sehr kompetent, professionell, unkompliziert. Auch englischsprechend. Sehr zu empfehlen.“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: rgb(81, 92, 76)"></span><cite style="font-style: normal; color: rgb(53, 56, 50)">Zoran K.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r2 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Sie ist einfach die Nummer 1. Seit Jahren habe ich Probleme mit meinen Fußnägeln und nur sie konnte mir da helfen. Wir kommen extra aus Oberhausen hierher und es lohnt sich. Danke, Nela!“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Rojda M.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r3 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Nela ist eine sehr freundliche und professionelle Frau. Ich empfehle ihre Leistungen von Herzen weiter.“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Jelena S.</cite><span>· Google-Bewertung</span></footer>
+</blockquote>
+</sc-if>
+</div>
+</div>
+<div style="margin-top: 16px; display: flex; flex-direction: column; align-items: stretch; gap: 14px">
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px">
+<span style="display: block; height: 2px; background: {{seg1}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg2}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg3}}; transition: background-color 0.4s ease"></span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #515C4C; white-space: nowrap">5 / 5 auf Google · <a href="#" style="color: #353832; border-bottom: 1px solid #353832">Alle Bewertungen</a></p>
+<div style="margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<span aria-live="polite" style="font-size: 13px; letter-spacing: 0.16em; color: #515C4C; min-width: 56px; text-align: left">{{rvLabel}}</span>
+<div style="display: flex; gap: 12px">
+<button type="button" onClick="{{ rvPrev }}" aria-label="Vorherige Bewertung" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M22 6H2M7 1L2 6l5 5"></path></svg></button>
+<button type="button" onClick="{{ rvNext }}" aria-label="Nächste Bewertung" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M0 6h20M15 1l5 5-5 5"></path></svg></button>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}">
+<div>
+<h2 id="reviews-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.1; color: #353832">Što kažu naši klijenti</h2>
+</div>
+<div style="margin-top: 16px">
+<div style="min-height: 300px; display: flex; flex-direction: column; justify-content: center">
+<sc-if value="{{ r1 }}" hint-placeholder-val="{{ true }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Ljubazna, vrlo kompetentna, profesionalna i nekomplicirana. Govori i engleski. Toplo preporučujem.“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: rgb(81, 92, 76)"></span><cite style="font-style: normal; color: rgb(53, 56, 50)">Zoran</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r2 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Ona je jednostavno broj 1. Godinama imam problema s noktima na nogama i samo mi je ona mogla pomoći. Dolazimo posebno iz Oberhausena i isplati se. Hvala, Nela!“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Rojda M.</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+<sc-if value="{{ r3 }}" hint-placeholder-val="{{ false }}">
+<blockquote style="margin: 0">
+<p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 26px; line-height: 1.3; letter-spacing: -0.005em; color: #353832">„Nela je vrlo ljubazna i profesionalna žena. Toplo preporučujem njezine usluge.“</p>
+<footer style="margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 13px; color: #515C4C"><span style="display: block; width: 32px; height: 1px; background: #515C4C"></span><cite style="font-style: normal; color: #353832">Jelena S.</cite><span>· Google recenzija</span></footer>
+</blockquote>
+</sc-if>
+</div>
+</div>
+<div style="margin-top: 16px; display: flex; flex-direction: column; align-items: stretch; gap: 14px">
+<div aria-hidden="true" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px">
+<span style="display: block; height: 2px; background: {{seg1}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg2}}; transition: background-color 0.4s ease"></span>
+<span style="display: block; height: 2px; background: {{seg3}}; transition: background-color 0.4s ease"></span>
+</div>
+<p style="margin: 0; font-size: 13px; color: #515C4C; white-space: nowrap">5 / 5 na Googleu · <a href="#" style="color: #353832; border-bottom: 1px solid #353832">Sve recenzije</a></p>
+<div style="margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<span aria-live="polite" style="font-size: 13px; letter-spacing: 0.16em; color: #515C4C; min-width: 56px; text-align: left">{{rvLabel}}</span>
+<div style="display: flex; gap: 12px">
+<button type="button" onClick="{{ rvPrev }}" aria-label="Prethodna recenzija" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M22 6H2M7 1L2 6l5 5"></path></svg></button>
+<button type="button" onClick="{{ rvNext }}" aria-label="Sljedeća recenzija" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; background: none; border: 1px solid rgba(53, 56, 50, 0.3); border-radius: 50%; cursor: pointer; padding: 0"><svg aria-hidden="true" width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#353832" stroke-width="1.2"><path d="M0 6h20M15 1l5 5-5 5"></path></svg></button>
+</div>
+</div>
+</div>
+</sc-if>
+</section>
+<section id="ueber-uns" aria-labelledby="about-title" style="box-sizing: border-box; padding: 88px 20px 48px; background: #F5F3EC">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><h2 id="about-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.06; letter-spacing: -0.01em; color: #353832"><span style="display: block">Das bin ich,</span><span style="display: block; font-style: italic; color: #515C4C">Daniela Lončar</span></h2>
+<p style="margin: 20px 0 0; font-size: 16px; line-height: 1.7; color: #515C4C">Als Fachfrau für medizinische Fußpflege arbeite ich mit einem genauen Blick für Details , und nehme mir Zeit für Ihre Wünsche.</p>
+<a class="btn btn-secondary" href="#ueber-uns" style="display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; height: 52px; box-sizing: border-box; padding: 0 24px; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832">Mehr über mich<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+<img src="assets/images/daniela-loncar.jpg" alt="Daniela Lončar" style="display: block; margin-top: 40px; width: 100%; height: 440px; object-fit: cover; object-position: center 25%; background: #E8E1D6">
+<div style="box-sizing: border-box; padding: 32px 24px 36px; background: linear-gradient(180deg, #B8C7AD 0%, #DCE6D5 55%, rgba(220, 230, 213, 0) 100%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; column-gap: 16px"><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{yVal}}<span style="font-size: 26px; color: #515C4C">+</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">Jahre Erfahrung</span></div><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{tVal}}<span style="font-size: 26px; color: #515C4C">+</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">Behandlungen</span></div><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{gVal}}<span style="font-size: 26px; color: #515C4C">/5</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">Google-Bewertungen</span></div></div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 44px; line-height: 1.06; letter-spacing: -0.01em; color: #353832"><span style="display: block">To sam ja,</span><span style="display: block; font-style: italic; color: #515C4C">Daniela Lončar</span></h2>
+<p style="margin: 20px 0 0; font-size: 16px; line-height: 1.7; color: #515C4C">Kao stručnjakinja za medicinsku pedikuru radim s okom za detalje i uzimam si vremena za Vaše želje.</p>
+<a class="btn btn-secondary" href="#ueber-uns" style="display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; height: 52px; box-sizing: border-box; padding: 0 24px; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: #353832">Više o meni<svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M0 5h16M12 1l4 4-4 4"></path></svg></a>
+<img src="assets/images/daniela-loncar.jpg" alt="Daniela Lončar" style="display: block; margin-top: 40px; width: 100%; height: 440px; object-fit: cover; object-position: center 25%; background: #E8E1D6">
+<div style="box-sizing: border-box; padding: 32px 24px 36px; background: linear-gradient(180deg, #B8C7AD 0%, #DCE6D5 55%, rgba(220, 230, 213, 0) 100%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 28px; column-gap: 16px"><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{yVal}}<span style="font-size: 26px; color: #515C4C">+</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">godina iskustva</span></div><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{tVal}}<span style="font-size: 26px; color: #515C4C">+</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">tretmana</span></div><div><span style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 44px; line-height: 1; color: #353832">{{gVal}}<span style="font-size: 26px; color: #515C4C">/5</span></span><span style="display: block; margin-top: 10px; font-size: 13px; color: #515C4C">Google recenzije</span></div></div></sc-if>
+</section>
+<section id="termin" aria-labelledby="cta-title" style="box-sizing: border-box; padding: 32px 20px 80px; background: #F5F3EC">
+<div style="box-sizing: border-box; padding: 56px 24px; background: #DCE6D5; text-align: center">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><h2 id="cta-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.08; letter-spacing: -0.01em; color: #353832">Bereit für <span style="font-style: italic; color: #515C4C">Ihren Termin?</span></h2>
+<p style="margin: 16px auto 0; max-width: 300px; font-size: 15px; line-height: 1.65; color: #515C4C">Rufen Sie an . Gemeinsam finden wir den passenden Termin für Sie.</p>
+<a class="btn btn-primary" href="kontakt.html" style="margin-top: 28px; display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Termin vereinbaren</a></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.08; letter-spacing: -0.01em; color: #353832">Spremni za <span style="font-style: italic; color: #515C4C">Vaš termin?</span></h2>
+<p style="margin: 16px auto 0; max-width: 300px; font-size: 15px; line-height: 1.65; color: #515C4C">Nazovite nas. Zajedno ćemo pronaći termin koji Vam odgovara.</p>
+<a class="btn btn-primary" href="kontakt.html" style="margin-top: 28px; display: flex; align-items: center; justify-content: center; height: 52px; box-sizing: border-box; background: #515C4C; color: #F5F3EC; border: 1px solid #515C4C; border-radius: 2px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em">Zakažite termin</a></sc-if>
+</div>
+</section>
+</main>
+<footer class="site-footer" style="box-sizing: border-box; padding: 64px 20px 0; background: linear-gradient(180deg, #515C4C 0%, #6E7C65 38%, #B8C7AD 72%, #E7ECE0 92%, #F5F3EC 100%); color: #F5F3EC">
+<sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><a href="#home" style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 26px; color: #F5F3EC">Kosmetikstudio Nela</a>
+<p style="margin: 12px 0 0; font-size: 14px; color: #DCE6D5">Professionelle Pflege. Natürliches Wohlbefinden.</p>
+<div style="margin-top: 16px; display: flex; gap: 16px; align-items: center">
+<a href="https://www.instagram.com/kosmetikstudio.nela/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; margin-left: -13px; align-items: center; justify-content: center; color: #F5F3EC"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+<a href="tel:+491776551514" style="font-size: 14px; color: #F5F3EC">+49 177 6551514</a>
+</div>
+<div style="margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px">
+<nav aria-label="Fußzeilennavigation"><h3 style="margin: 0 0 16px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 22px; color: #F5F3EC">Navigation</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#home" style="color: #F5F3EC">Home</a></li><li><a href="#behandlungen" style="color: #F5F3EC">Behandlungen &amp; Preise</a></li><li><a href="#ueber-uns" style="color: #F5F3EC">Über uns</a></li><li><a href="kontakt.html" style="color: #F5F3EC">Kontakt</a></li></ul></nav>
+<div><h3 style="margin: 0 0 16px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 22px; color: #F5F3EC">Rechtliches</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#impressum" style="color: #F5F3EC">Impressum</a></li><li><a href="#datenschutz" style="color: #F5F3EC">Datenschutz</a></li></ul></div>
+</div>
+<p aria-hidden="true" style="margin: 56px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: rgba(245, 243, 236, 0.5); text-align: center">Kosmetikstudio Nela</p>
+<div style="margin-top: 32px; padding: 20px 0 24px; border-top: 1px solid rgba(53, 56, 50, 0.16); display: flex; flex-direction: column; gap: 6px; font-size: 11px; letter-spacing: 0.04em; color: #515C4C">
+<span>© 2026 Kosmetikstudio Nela. Alle Rechte vorbehalten.</span>
+<span>Gronauerstraße 24 · 60385 Frankfurt am Main</span>
+</div></sc-if>
+<sc-if value="{{ isHr }}" hint-placeholder-val="{{ false }}"><a href="#home" style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 26px; color: #F5F3EC">Kosmetikstudio Nela</a>
+<p style="margin: 12px 0 0; font-size: 14px; color: #DCE6D5">Profesionalna njega. Prirodno blagostanje.</p>
+<div style="margin-top: 16px; display: flex; gap: 16px; align-items: center">
+<a href="https://www.instagram.com/kosmetikstudio.nela/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; margin-left: -13px; align-items: center; justify-content: center; color: #F5F3EC"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+<a href="tel:+491776551514" style="font-size: 14px; color: #F5F3EC">+49 177 6551514</a>
+</div>
+<div style="margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px">
+<nav aria-label="Navigacija u podnožju"><h3 style="margin: 0 0 16px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 22px; color: #F5F3EC">Navigation</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#home" style="color: #F5F3EC">Početna</a></li><li><a href="#behandlungen" style="color: #F5F3EC">Tretmani i cijene</a></li><li><a href="#ueber-uns" style="color: #F5F3EC">O nama</a></li><li><a href="kontakt.html" style="color: #F5F3EC">Kontakt</a></li></ul></nav>
+<div><h3 style="margin: 0 0 16px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 22px; color: #F5F3EC">Pravno</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px"><li><a href="#impressum" style="color: #F5F3EC">Impressum</a></li><li><a href="#datenschutz" style="color: #F5F3EC">Zaštita podataka</a></li></ul></div>
+</div>
+<p aria-hidden="true" style="margin: 56px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 36px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; color: rgba(245, 243, 236, 0.5); text-align: center">Kosmetikstudio Nela</p>
+<div style="margin-top: 32px; padding: 20px 0 24px; border-top: 1px solid rgba(53, 56, 50, 0.16); display: flex; flex-direction: column; gap: 6px; font-size: 11px; letter-spacing: 0.04em; color: #515C4C">
+<span>© 2026 Kosmetikstudio Nela. Sva prava pridržana.</span>
+<span>Gronauerstraße 24 · 60385 Frankfurt am Main</span>
+</div></sc-if>
+</footer>
+</div>
+</template>
+<div id="dc-root"></div>
+<script src="js/dc-lite.js"></script>
+<script>
+var DesktopPage = (function () {
+class Component extends DCLogic {
+componentDidMount() {
+var self = this;
+if (typeof IntersectionObserver !== 'undefined') {
+var ab = document.getElementById('ueber-uns');
+this._cuIo = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { self.startCount(); } else { self.resetCount(); } }); }, { threshold: 0.25 });
+if (ab) this._cuIo.observe(ab);
+} else { this.setState({ cu: 1 }); }
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce || typeof IntersectionObserver === 'undefined') return;
+var vis = {};
+var H = 1710, STEP = 50;
+this._io = new IntersectionObserver(function (entries) {
+entries.forEach(function (e) {
+var k = +e.target.getAttribute('data-i');
+if (e.isIntersecting && e.intersectionRect.height > 0) {
+var off = e.intersectionRect.top - e.boundingClientRect.top;
+vis[k] = [k * STEP + off, k * STEP + off + e.intersectionRect.height];
+} else {
+delete vis[k];
+}
+});
+var lo = Infinity, hi = -Infinity;
+Object.keys(vis).forEach(function (k) { lo = Math.min(lo, vis[k][0]); hi = Math.max(hi, vis[k][1]); });
+if (lo === Infinity) return;
+var p = Math.max(-0.5, Math.min(0.5, (lo + hi) / 2 / H - 0.5));
+if (Math.abs(p - ((self.state && self.state.gp) || 0)) > 0.002) self.setState({ gp: p });
+}, { threshold: [0, 0.2, 0.4, 0.6, 0.8, 1] });
+var marks = document.querySelectorAll('[data-gal-sentinel]');
+for (var n = 0; n < marks.length; n++) this._io.observe(marks[n]);
+}
+resetCount() {
+if (this._cuRaf) cancelAnimationFrame(this._cuRaf);
+this._cuRaf = null;
+this._counted = false;
+if ((this.state && this.state.cu) !== 0) this.setState({ cu: 0 });
+}
+startCount() {
+var self = this;
+if (this._counted) return;
+this._counted = true;
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) { this.setState({ cu: 1 }); return; }
+var t0 = null;
+var step = function (t) {
+if (t0 === null) t0 = t;
+var p = Math.min(1, (t - t0) / 1800);
+self.setState({ cu: 1 - Math.pow(1 - p, 3) });
+if (p < 1) self._cuRaf = requestAnimationFrame(step);
+};
+this._cuRaf = requestAnimationFrame(step);
+}
+componentWillUnmount() {
+if (this._cuIo) this._cuIo.disconnect();
+if (this._cuRaf) cancelAnimationFrame(this._cuRaf);
+if (this._io) this._io.disconnect();
+}
+renderVals() {
+var de = ((this.state && this.state.lang) || (function(){try{var q=String(location.search+location.hash).match(/lang=(hr|de)/);if(q)return q[1];return window.localStorage.getItem('nela-lang');}catch(e){return null;}})() || 'de') !== 'hr';
+var sel = (this.state && this.state.sel !== undefined) ? this.state.sel : 1;
+var open = sel !== 0;
+var self = this;
+var gp = (this.state && this.state.gp) || 0;
+var rv = (this.state && this.state.rv) || 1;
+var selfR = this;
+var cu = (this.state && this.state.cu) || 0;
+var num = function (v) { if (v === null || v === undefined || v === '' || isNaN(+v)) return '[XX]'; return Math.round(+v * cu).toLocaleString('de-DE'); };
+var tv = {
+yVal: num(this.props.years ?? 20), tVal: num(this.props.treatments ?? 10000),
+gVal: String(Math.round(5 * cu)),
+rvLabel: '0' + rv + ' / 03',
+r1: rv === 1, r2: rv === 2, r3: rv === 3,
+seg1: rv === 1 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+seg2: rv === 2 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+seg3: rv === 3 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+rvPrev: function () { selfR.setState({ rv: rv === 1 ? 3 : rv - 1 }); },
+rvNext: function () { selfR.setState({ rv: rv === 3 ? 1 : rv + 1 }); },
+g1: Math.round(gp * 80), g2: Math.round(gp * -60), g3: Math.round(gp * 140), g4: Math.round(gp * -90), g5: Math.round(gp * 50), g6: Math.round(gp * 120), g7: Math.round(gp * -70),
+shiftX: open ? 0 : 376,
+tHeight: open ? 760 : 560,
+align: open ? 'left' : 'center',
+justify: open ? 'flex-start' : 'center',
+bodyMargin: open ? '0' : 'auto',
+panelOpacity: open ? 1 : 0,
+panelVis: open ? 'visible' : 'hidden',
+visDelay: open ? '0s' : '0.7s',
+panelShift: open ? 0 : 32,
+panelHidden: open ? 'false' : 'true',
+closeDetail: function () { self.setState({ sel: 0 }); }
+};
+for (var n = 1; n <= 7; n++) {
+(function (k) {
+tv['pick' + k] = function () { self.setState({ sel: sel === k ? 0 : k }); };
+})(n);
+tv['show' + n] = sel === n;
+tv['on' + n] = sel === n ? 'true' : 'false';
+tv['c' + n] = (sel === n || !open) ? '#353832' : '#6B7365';
+tv['s' + n] = sel === n ? 'italic' : 'normal';
+tv['u' + n] = sel === n ? '#353832' : 'transparent';
+tv['rot' + n] = sel === n ? '45' : '0';
+}
+return Object.assign(tv, {
+isDe: de,
+isHr: !de,
+deOn: de ? 'true' : 'false',
+hrOn: de ? 'false' : 'true',
+deColor: de ? '#353832' : '#6B7365',
+hrColor: de ? '#6B7365' : '#353832',
+deLine: de ? '#353832' : 'transparent',
+hrLine: de ? 'transparent' : '#353832',
+pickDe: () => { try{window.localStorage.setItem('nela-lang','de');}catch(e){} this.setState({ lang: 'de' }); },
+pickHr: () => { try{window.localStorage.setItem('nela-lang','hr');}catch(e){} this.setState({ lang: 'hr' }); }
+});
+}
+}
+return Component;
+})();
+var MobilePage = (function () {
+class Component extends DCLogic {
+componentDidMount() {
+var self = this;
+if (typeof IntersectionObserver !== 'undefined') {
+var ab = document.getElementById('ueber-uns');
+this._cuIo = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { self.startCount(); } else { self.resetCount(); } }); }, { threshold: 0.25 });
+if (ab) this._cuIo.observe(ab);
+} else { this.setState({ cu: 1 }); }
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce || typeof IntersectionObserver === 'undefined') return;
+var vis = {};
+var H = 1710, STEP = 50;
+this._io = new IntersectionObserver(function (entries) {
+entries.forEach(function (e) {
+var k = +e.target.getAttribute('data-i');
+if (e.isIntersecting && e.intersectionRect.height > 0) {
+var off = e.intersectionRect.top - e.boundingClientRect.top;
+vis[k] = [k * STEP + off, k * STEP + off + e.intersectionRect.height];
+} else {
+delete vis[k];
+}
+});
+var lo = Infinity, hi = -Infinity;
+Object.keys(vis).forEach(function (k) { lo = Math.min(lo, vis[k][0]); hi = Math.max(hi, vis[k][1]); });
+if (lo === Infinity) return;
+var p = Math.max(-0.5, Math.min(0.5, (lo + hi) / 2 / H - 0.5));
+if (Math.abs(p - ((self.state && self.state.gp) || 0)) > 0.002) self.setState({ gp: p });
+}, { threshold: [0, 0.2, 0.4, 0.6, 0.8, 1] });
+var marks = document.querySelectorAll('[data-gal-sentinel]');
+for (var n = 0; n < marks.length; n++) this._io.observe(marks[n]);
+}
+resetCount() {
+if (this._cuRaf) cancelAnimationFrame(this._cuRaf);
+this._cuRaf = null;
+this._counted = false;
+if ((this.state && this.state.cu) !== 0) this.setState({ cu: 0 });
+}
+startCount() {
+var self = this;
+if (this._counted) return;
+this._counted = true;
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (reduce) { this.setState({ cu: 1 }); return; }
+var t0 = null;
+var step = function (t) {
+if (t0 === null) t0 = t;
+var p = Math.min(1, (t - t0) / 1800);
+self.setState({ cu: 1 - Math.pow(1 - p, 3) });
+if (p < 1) self._cuRaf = requestAnimationFrame(step);
+};
+this._cuRaf = requestAnimationFrame(step);
+}
+componentWillUnmount() {
+if (this._cuIo) this._cuIo.disconnect();
+if (this._cuRaf) cancelAnimationFrame(this._cuRaf);
+if (this._io) this._io.disconnect();
+}
+renderVals() {
+var de = ((this.state && this.state.lang) || (function(){try{var q=String(location.search+location.hash).match(/lang=(hr|de)/);if(q)return q[1];return window.localStorage.getItem('nela-lang');}catch(e){return null;}})() || 'de') !== 'hr';
+var sel = (this.state && this.state.sel !== undefined) ? this.state.sel : 1;
+var open = sel !== 0;
+var self = this;
+var gp = (this.state && this.state.gp) || 0;
+var rv = (this.state && this.state.rv) || 1;
+var selfR = this;
+var cu = (this.state && this.state.cu) || 0;
+var num = function (v) { if (v === null || v === undefined || v === '' || isNaN(+v)) return '[XX]'; return Math.round(+v * cu).toLocaleString('de-DE'); };
+var tv = {
+yVal: num(this.props.years ?? 20), tVal: num(this.props.treatments ?? 10000),
+gVal: String(Math.round(5 * cu)),
+rvLabel: '0' + rv + ' / 03',
+r1: rv === 1, r2: rv === 2, r3: rv === 3,
+seg1: rv === 1 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+seg2: rv === 2 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+seg3: rv === 3 ? '#353832' : 'rgba(53, 56, 50, 0.18)',
+rvPrev: function () { selfR.setState({ rv: rv === 1 ? 3 : rv - 1 }); },
+rvNext: function () { selfR.setState({ rv: rv === 3 ? 1 : rv + 1 }); },
+g1: Math.round(gp * 80), g2: Math.round(gp * -60), g3: Math.round(gp * 140), g4: Math.round(gp * -90), g5: Math.round(gp * 50), g6: Math.round(gp * 120), g7: Math.round(gp * -70),
+shiftX: open ? 0 : 376,
+tHeight: open ? 760 : 560,
+align: open ? 'left' : 'center',
+justify: open ? 'flex-start' : 'center',
+bodyMargin: open ? '0' : 'auto',
+panelOpacity: open ? 1 : 0,
+panelVis: open ? 'visible' : 'hidden',
+visDelay: open ? '0s' : '0.7s',
+panelShift: open ? 0 : 32,
+panelHidden: open ? 'false' : 'true',
+closeDetail: function () { self.setState({ sel: 0 }); }
+};
+for (var n = 1; n <= 7; n++) {
+(function (k) {
+tv['pick' + k] = function () { self.setState({ sel: sel === k ? 0 : k }); };
+})(n);
+tv['show' + n] = sel === n;
+tv['on' + n] = sel === n ? 'true' : 'false';
+tv['c' + n] = (sel === n || !open) ? '#353832' : '#6B7365';
+tv['s' + n] = sel === n ? 'italic' : 'normal';
+tv['u' + n] = sel === n ? '#353832' : 'transparent';
+tv['rot' + n] = sel === n ? '45' : '0';
+}
+return Object.assign(tv, {
+menuOpen: !!(this.state && this.state.menu),
+menuOn: (this.state && this.state.menu) ? 'true' : 'false',
+bar1: (this.state && this.state.menu) ? 4 : 0, bar2: (this.state && this.state.menu) ? -4 : 0,
+rot1m: (this.state && this.state.menu) ? 45 : 0, rot2m: (this.state && this.state.menu) ? -45 : 0,
+toggleMenu: () => { this.setState({ menu: !(this.state && this.state.menu) }); },
+closeMenu: () => { this.setState({ menu: false }); },
+
+isDe: de,
+isHr: !de,
+deOn: de ? 'true' : 'false',
+hrOn: de ? 'false' : 'true',
+deColor: de ? '#353832' : '#6B7365',
+hrColor: de ? '#6B7365' : '#353832',
+deLine: de ? '#353832' : 'transparent',
+hrLine: de ? 'transparent' : '#353832',
+pickDe: () => { try{window.localStorage.setItem('nela-lang','de');}catch(e){} this.setState({ lang: 'de' }); },
+pickHr: () => { try{window.localStorage.setItem('nela-lang','hr');}catch(e){} this.setState({ lang: 'hr' }); }
+});
+}
+}
+return Component;
+})();
+DC.responsive([
+  { media: '(max-width: 767px)', tpl: 'dc-mobile', component: MobilePage, props: {"years": 20, "treatments": 10000} },
+  { tpl: 'dc-desktop', component: DesktopPage, props: {"years": 20, "treatments": 10000}, width: 1440 }
+]);
+</script>
+</body>
+</html>
