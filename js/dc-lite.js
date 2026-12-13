@@ -145,12 +145,16 @@
     }
     function fit() {
       // Desktop-Layout ist 1440 px breit: auf schmaleren Bildschirmen proportional verkleinern
+      var z = 1;
       if (current && current.width) {
         var w = document.documentElement.clientWidth;
-        root.style.zoom = w < current.width ? String(w / current.width) : '';
+        z = w < current.width ? w / current.width : 1;
+        root.style.zoom = z < 1 ? String(z) : '';
       } else {
         root.style.zoom = '';
       }
+      // Sichtbare Bildschirmhöhe (in Layout-Pixeln) für die Hero-Höhe: --nela-vh
+      document.documentElement.style.setProperty('--nela-vh', (window.innerHeight / z) + 'px');
     }
     function render(first) {
       var v = pick();
