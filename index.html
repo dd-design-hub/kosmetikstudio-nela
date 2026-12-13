@@ -3,10 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#F5F3EC">
 <title>Kosmetikstudio Nela – Home</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Manrope:wght@400;500;600&amp;display=swap">
-<style>body{margin:0;background:#F5F3EC}</style>
+<style>
+/* Nur helles Farbschema: verhindert automatisches Abdunkeln durch mobile Browser */
+:root{color-scheme:only light;background:#F5F3EC}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#F5F3EC;color:#353832}
+</style>
 </head>
 <body>
 <!-- Desktop-Version (1440 px) -->
@@ -66,11 +74,11 @@ button:focus-visible,a:focus-visible{outline:1px solid #515C4C;outline-offset:4p
 
 <main>
 <section aria-labelledby="hero-title" style="box-sizing: border-box; padding: 0">
-<div style="position: relative; height: 812px; overflow: hidden; background: #F5F3EC">
+<div style="position: relative; height: clamp(540px, calc(var(--nela-vh, 900px) - 88px), 812px); overflow: hidden; background: #F5F3EC">
 <img class="slowzoom" src="assets/images/salon-hero.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 60%; filter: saturate(0.8)">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(245, 243, 236, 0.9) 0%, rgba(245, 243, 236, 0.78) 45%, rgba(245, 243, 236, 0.5) 100%)"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, #F5F3EC 0%, rgba(245, 243, 236, 0.7) 18%, rgba(245, 243, 236, 0) 50%), linear-gradient(180deg, #F5F3EC 0%, rgba(245, 243, 236, 0) 14%)"></div>
-<div style="position: absolute; inset: 0; box-sizing: border-box; padding: 0 64px 88px; display: flex; flex-direction: column; justify-content: flex-end">
+<div style="position: absolute; inset: 0; box-sizing: border-box; padding: 0 64px clamp(56px, calc(var(--nela-vh, 900px) - 812px), 88px); display: flex; flex-direction: column; justify-content: flex-end">
 <sc-if value="{{ isDe }}" hint-placeholder-val="{{ true }}"><div>
 <h1 id="hero-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 92px; line-height: 1; letter-spacing: -0.02em; color: #353832">
 <span class="rise d1" style="display: block">Professionelle Pflege.</span>
